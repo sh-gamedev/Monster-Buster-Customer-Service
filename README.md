@@ -57,7 +57,10 @@ Godot will create its local `.godot/` editor cache the first time the project is
 
 **Game creator:** `sh_gamedev`.
 
-Some assets in the project may come from external sources. Add their creators, source links, and license details here as they are verified. Confirm each asset's license before redistributing a game build.
+- **Code assistance:** ChatGPT.
+- **Asset assistance:** Claude was used for some assets.
+
+Some assets may also come from external sources. Add their original creators, source links, and license details here as they are verified. Confirm each asset's license before redistributing a game build.
 
 ## License
 
