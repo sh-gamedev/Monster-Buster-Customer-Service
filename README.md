@@ -2,6 +2,8 @@
 
 A Godot game project that mixes monster hunting with a customer-service themed setting. The project includes a 3D environment with shift-based levels, 2D service levels, a level selection flow, and animated enemy encounters.
 
+**Created by:** `sh_gamedev`
+
 > This is a work in progress. Features, levels, and controls may change as development continues.
 
 ## Project highlights
