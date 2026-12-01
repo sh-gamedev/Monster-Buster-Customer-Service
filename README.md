@@ -6,7 +6,7 @@ A Godot game project that mixes monster hunting with a customer-service themed s
 
 ## Project highlights
 
-- **3D shift levels** with first-person movement and sprinting.
+- **3D shift levels** with a player sitting infornt of a computer
 - **2D service levels** with a player character, health system, and monster-buster weapon.
 - **Enemy encounters** featuring ground monsters and flying ghosts with projectiles.
 - **Menus and interface scenes** for starting the game, selecting levels, settings, and incoming calls.
@@ -60,7 +60,7 @@ Godot will create its local `.godot/` editor cache the first time the project is
 - **Code assistance:** ChatGPT.
 - **Asset assistance:** Claude was used for some assets.
 
-Some assets may also come from external sources. Add their original creators, source links, and license details here as they are verified. Confirm each asset's license before redistributing a game build.
+
 
 ## License
 
