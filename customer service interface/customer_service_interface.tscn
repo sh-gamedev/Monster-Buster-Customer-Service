@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://dm28vdet4x4it"]
+
+[ext_resource type="Script" uid="uid://dklyu82vqu4au" path="res://customer service interface/start.gd" id="1_1nv3b"]
+[ext_resource type="Script" uid="uid://b0pbqi2xvn5mo" path="res://customer service interface/exit.gd" id="1_4w3uj"]
+
+[sub_resource type="SystemFont" id="SystemFont_4w3uj"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_iikqx"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+font_stretch = 50
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_874jn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4w3uj"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ara1e"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="customer-service interface" type="Control" unique_id=875641599]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1008735552]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(48.120003, 27.479998)
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1281136419]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 90.0
+offset_right = 2236.0
+offset_bottom = 315.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 110
+text = "Monster-buster 
+Customer Service"
+
+[node name="Button" type="Button" parent="." unique_id=1214656583]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 400.0
+offset_right = 520.0
+offset_bottom = 521.0
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_iikqx")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_874jn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4w3uj")
+text = "[Start]"
+script = ExtResource("1_1nv3b")
+room_path = "uid://bi5jpibwq6jqq"
+
+[node name="Button2" type="Button" parent="." unique_id=383631653]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 578.00006
+offset_right = 586.0
+offset_bottom = 699.00006
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_iikqx")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_874jn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ara1e")
+text = "[Info]"
+script = ExtResource("1_1nv3b")
+room_path = "uid://d4hiyvfovhf3r"
+
+[node name="Button3" type="Button" parent="." unique_id=1080040231]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 758.00006
+offset_right = 586.0
+offset_bottom = 879.00006
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_iikqx")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_874jn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ara1e")
+text = "[Exit]"
+script = ExtResource("1_4w3uj")

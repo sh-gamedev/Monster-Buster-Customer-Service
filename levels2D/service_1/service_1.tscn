@@ -1,0 +1,270 @@
+[gd_scene format=3 uid="uid://ckqvhm6m6gyix"]
+
+[ext_resource type="PackedScene" uid="uid://bfsvw1chq0qnf" path="res://player2d/player_2d.tscn" id="1_8o46m"]
+[ext_resource type="Texture2D" uid="uid://bkdvdprkbey1i" path="res://animations/death_frames/death_frame_1.png" id="3_2p4dy"]
+[ext_resource type="PackedScene" uid="uid://djn1i2obln6ef" path="res://monster_enemy/monster.tscn" id="3_kcusv"]
+[ext_resource type="Texture2D" uid="uid://dwtbkt0b5wtgr" path="res://animations/death_frames/death_frame_2.png" id="4_ogwtl"]
+[ext_resource type="Texture2D" uid="uid://kippcu1wcwd" path="res://animations/death_frames/death_frame_3.png" id="5_gnusm"]
+[ext_resource type="Texture2D" uid="uid://bssdw6nqwdk85" path="res://animations/death_frames/death_frame_4.png" id="6_x0cl5"]
+[ext_resource type="Texture2D" uid="uid://o3fnsvnrto1n" path="res://animations/death_frames/death_frame_5.png" id="7_yynkh"]
+[ext_resource type="Texture2D" uid="uid://cvajfvlp3ulv4" path="res://animations/death_frames/death_frame_6.png" id="8_tp5hj"]
+[ext_resource type="Texture2D" uid="uid://cu8nj1h5k31kc" path="res://animations/death_frames/death_frame_7.png" id="9_4nbb0"]
+[ext_resource type="Texture2D" uid="uid://coq7uegldjqr1" path="res://animations/death_frames/death_frame_8.png" id="10_w80ew"]
+[ext_resource type="Texture2D" uid="uid://vha6gmb5w1vf" path="res://animations/death_frames/death_frame_9.png" id="11_e21mu"]
+[ext_resource type="Texture2D" uid="uid://dhk1d5otc12o5" path="res://animations/death_frames/death_frame_10.png" id="12_qsqgo"]
+[ext_resource type="Texture2D" uid="uid://de52tso6e65r" path="res://animations/death_frames/death_frame_11.png" id="13_621p8"]
+[ext_resource type="Texture2D" uid="uid://drtwk2t7gbwk0" path="res://textures/door123.png" id="14_4nbb0"]
+[ext_resource type="Texture2D" uid="uid://dtdowfdof86e0" path="res://textures/bookshelf.png" id="15_w80ew"]
+[ext_resource type="Texture2D" uid="uid://dmj35kimvjpya" path="res://textures/window123.png" id="16_e21mu"]
+[ext_resource type="Texture2D" uid="uid://c4ljpc5636hcy" path="res://textures/painting_123.png" id="17_qsqgo"]
+[ext_resource type="Texture2D" uid="uid://cgq4qf55sv47y" path="res://textures/shift_213.png" id="18_621p8"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kh56w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0e54j"]
+size = Vector2(1938.5005, 67)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3lawi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kh56w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8yynt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_2p4dy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ogwtl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gnusm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x0cl5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yynkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tp5hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4nbb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_w80ew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_e21mu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qsqgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_621p8")
+}],
+"loop": 1,
+"name": &"complete",
+"speed": 16.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_621p8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_2p4dy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ogwtl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gnusm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x0cl5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yynkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tp5hj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4nbb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_w80ew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_e21mu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qsqgo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_621p8")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 16.0
+}]
+
+[node name="service_1" type="Node2D" unique_id=88567422]
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1794900449]
+modulate = Color(0.19215687, 0.4, 0.1882353, 1)
+self_modulate = Color(0.9717755, 0.97177535, 0.97177535, 1)
+position = Vector2(966.3207, 518.1172)
+rotation = 3.1415927
+scale = Vector2(3948.44, -1844.0691)
+mesh = SubResource("BoxMesh_kh56w")
+
+[node name="Painting123" type="Sprite2D" parent="." unique_id=597557000]
+position = Vector2(916, 715)
+texture = ExtResource("17_qsqgo")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=878084236]
+position = Vector2(959.00006, 1054)
+scale = Vector2(0.9999996, 0.99999976)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=888760797]
+shape = SubResource("RectangleShape2D_0e54j")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D" unique_id=1012458256]
+modulate = Color(0.27615574, 0.1733832, 0.1110288, 1)
+position = Vector2(3.249878, -0.375)
+scale = Vector2(1940.001, 66.249954)
+mesh = SubResource("BoxMesh_3lawi")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=954486957]
+position = Vector2(979.0004, -515.0002)
+scale = Vector2(2.0858393, 54.855213)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1633643782]
+position = Vector2(-979.00055, -515.0002)
+scale = Vector2(2.0858393, 54.855213)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=577114902]
+position = Vector2(-716.0004, -2027.0005)
+scale = Vector2(2.0858393, 97.73118)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="Window123" type="Sprite2D" parent="." unique_id=1421338625]
+position = Vector2(316, 284)
+scale = Vector2(1.7888937, 1.7888937)
+texture = ExtResource("16_e21mu")
+
+[node name="Bookshelf" type="Sprite2D" parent="." unique_id=971334481]
+position = Vector2(492, 949)
+scale = Vector2(0.55173105, 0.55173105)
+texture = ExtResource("15_w80ew")
+
+[node name="Bookshelf2" type="Sprite2D" parent="Bookshelf" unique_id=1621362466]
+position = Vector2(-251.93445, 0.00012207031)
+texture = ExtResource("15_w80ew")
+
+[node name="Bookshelf3" type="Sprite2D" parent="Bookshelf" unique_id=1729753578]
+position = Vector2(0, -254.43274)
+texture = ExtResource("15_w80ew")
+
+[node name="Bookshelf4" type="Sprite2D" parent="Bookshelf" unique_id=565502962]
+position = Vector2(-251.93445, -254.43262)
+texture = ExtResource("15_w80ew")
+
+[node name="Door123" type="Sprite2D" parent="." unique_id=1590801414]
+position = Vector2(1677, 842)
+scale = Vector2(0.69392574, 0.6939257)
+texture = ExtResource("14_4nbb0")
+
+[node name="player2d" parent="." unique_id=496814731 node_paths=PackedStringArray("death_animation") instance=ExtResource("1_8o46m")]
+position = Vector2(1736, 955)
+fire_rate = 1.5
+reload_on_death = false
+reload_delay = 2.0
+death_animation = NodePath("../death")
+death_scene_path = "uid://ckqvhm6m6gyix"
+
+[node name="MonsterEnemy" parent="." unique_id=141252961 node_paths=PackedStringArray("completion_animation") instance=ExtResource("3_kcusv")]
+position = Vector2(165, -869)
+jump_attack_damage = 18
+target_path = NodePath("../player2d")
+jump_shake_strength = 13.0
+jump_shake_duration = 0.3
+next_room_path = "uid://blunvsk01chby"
+completion_animation = NodePath("../complete")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=820692692]
+anchor_mode = 0
+
+[node name="complete" type="AnimatedSprite2D" parent="." unique_id=1766819857]
+z_index = 6
+position = Vector2(958, 543)
+scale = Vector2(1.1600013, 1.12)
+sprite_frames = SubResource("SpriteFrames_8yynt")
+animation = &"complete"
+
+[node name="death" type="AnimatedSprite2D" parent="." unique_id=1049013346]
+position = Vector2(958, 543)
+scale = Vector2(1.1600013, 1.12)
+sprite_frames = SubResource("SpriteFrames_621p8")
+animation = &"death"

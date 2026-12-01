@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://ghost_enemy/projectile/bolt_0.png" id="b0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/projectile/bolt_1.png" id="b1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/projectile/bolt_2.png" id="b2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/projectile/bolt_3.png" id="b3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("b0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("b1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("b2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("b3")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 10.0
+}]

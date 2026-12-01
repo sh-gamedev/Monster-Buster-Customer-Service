@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://d4hiyvfovhf3r"]
+
+[ext_resource type="Script" uid="uid://dklyu82vqu4au" path="res://customer service interface/start.gd" id="1_ucsox"]
+[ext_resource type="Texture2D" uid="uid://evsc1ma43xql" path="res://textures/Screenshot 2025-10-05 153920.png" id="2_8cky2"]
+
+[sub_resource type="SystemFont" id="SystemFont_4w3uj"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_xmjh2"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+font_stretch = 50
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hy2h5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xmg2i"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Level_select" type="Control" unique_id=875641599]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -6.0
+offset_right = 3.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1008735552]
+layout_mode = 0
+offset_left = -150.0
+offset_top = -263.0
+offset_right = -110.0
+offset_bottom = -223.0
+scale = Vector2(56.916122, 255.92462)
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1281136419]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 60.0
+offset_right = 2274.0
+offset_bottom = 285.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 110
+text = "Info"
+
+[node name="Label3" type="Label" parent="." unique_id=1836354907]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 703.0
+offset_right = 2081.0
+offset_bottom = 928.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 85
+text = "sh_gamedev"
+
+[node name="Screenshot20251005153920" type="Sprite2D" parent="." unique_id=1389130720]
+position = Vector2(287, 433)
+texture = ExtResource("2_8cky2")
+
+[node name="Label2" type="Label" parent="." unique_id=816299693]
+layout_mode = 0
+offset_left = 559.0
+offset_top = 233.0
+offset_right = 5069.0
+offset_bottom = 650.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 60
+text = "I make video games, I have a mind which 
+allows me to make 65% of my game, the 
+other 35% is AI.
+i know that sounds bad but
+ I rather start 
+making games before i learn coding, 
+My favorite game engine is Godot , 
+i don't know how to code yet but imma 
+learn gdscript.✌️"
+
+[node name="Button" type="Button" parent="." unique_id=998356953]
+layout_mode = 0
+offset_left = 1.5258789e-05
+offset_top = 12.000061
+offset_right = 160.27003
+offset_bottom = 173.00006
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_xmjh2")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hy2h5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xmg2i")
+text = "⮜"
+script = ExtResource("1_ucsox")
+room_path = "uid://dm28vdet4x4it"

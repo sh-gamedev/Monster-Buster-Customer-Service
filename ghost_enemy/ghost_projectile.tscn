@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://qpih28s38tlw"]
+
+[ext_resource type="Script" uid="uid://bj62nvrx4emao" path="res://ghost_enemy/ghost_projectile.gd" id="1_proj"]
+[ext_resource type="SpriteFrames" path="res://ghost_enemy/projectile/ghost_bolt_frames.tres" id="2_frames"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_proj"]
+radius = 18.617025
+
+[node name="GhostProjectile" type="Area2D" unique_id=236827010]
+script = ExtResource("1_proj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2057894311]
+texture_filter = 1
+sprite_frames = ExtResource("2_frames")
+animation = &"fly"
+autoplay = "fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1317022953]
+scale = Vector2(1.8799996, 1.8800001)
+shape = SubResource("CircleShape2D_proj")

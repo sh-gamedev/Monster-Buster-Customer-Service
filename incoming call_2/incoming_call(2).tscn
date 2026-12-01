@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://cuenc5ol3yo3x"]
+
+[ext_resource type="Shader" uid="uid://qiadmfa750ao" path="res://incoming call_2/call_ani_shader.gdshader" id="1_137en"]
+[ext_resource type="Texture2D" uid="uid://bvq3vjmtujvdc" path="res://animations/call_animation/call (1).png" id="2_4qrcy"]
+[ext_resource type="Texture2D" uid="uid://by48u6ttnr3co" path="res://animations/call_animation/call(2).png" id="3_83n1u"]
+[ext_resource type="Texture2D" uid="uid://bdwj8lip0dcgl" path="res://animations/call_animation/call(3).png" id="4_l804o"]
+[ext_resource type="Texture2D" uid="uid://cho6alfcw8evn" path="res://animations/call_animation/call(5).png" id="5_ck1x6"]
+[ext_resource type="Texture2D" uid="uid://b7l02llyksqxs" path="res://animations/call_animation/call(6).png" id="6_i41cv"]
+[ext_resource type="Texture2D" uid="uid://qpyeo0japmrt" path="res://animations/call_animation/call(7).png" id="7_2t6ib"]
+[ext_resource type="Texture2D" uid="uid://bgx3feuvjmrra" path="res://animations/call_animation/call(8).png" id="8_uebf1"]
+[ext_resource type="Script" uid="uid://cjh5nibkj8l4k" path="res://incoming call_2/call_ani.gd" id="9_urv0e"]
+[ext_resource type="Script" uid="uid://daph88cykntu8" path="res://incoming call_2/call_ani_button.gd" id="10_fduca"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2ugbf"]
+shader = ExtResource("1_137en")
+shader_parameter/hovered = false
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iikqx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4qrcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_83n1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_l804o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ck1x6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i41cv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2t6ib")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_uebf1")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SystemFont" id="SystemFont_x3x1a"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[node name="incoming call(1)" type="Control" unique_id=1881326920]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=469672591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="call_ani" type="AnimatedSprite2D" parent="." unique_id=1674729541]
+material = SubResource("ShaderMaterial_2ugbf")
+position = Vector2(1564, 501.00003)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_iikqx")
+script = ExtResource("9_urv0e")
+
+[node name="TextureButton" type="TextureButton" parent="call_ani" unique_id=1915468426]
+offset_left = -74.66667
+offset_top = -92.000015
+offset_right = 87.33333
+offset_bottom = 79.999985
+texture_normal = ExtResource("2_4qrcy")
+script = ExtResource("10_fduca")
+room_path = "uid://1kpwxf6vhjgm"
+
+[node name="Label" type="Label" parent="." unique_id=1938420934]
+layout_mode = 0
+offset_left = 101.0
+offset_top = 428.0
+offset_right = 2147.0
+offset_bottom = 653.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_x3x1a")
+theme_override_font_sizes/font_size = 170
+text = "incoming call"

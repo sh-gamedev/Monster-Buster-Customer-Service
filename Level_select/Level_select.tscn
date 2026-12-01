@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://bi5jpibwq6jqq"]
+
+[ext_resource type="Script" uid="uid://bjb8qqku6r4it" path="res://Level_select/simple-changer.gd" id="2_hy2h5"]
+[ext_resource type="Script" uid="uid://cpo61r6h1sjaq" path="res://Level_select/level_check.gd" id="2_xmjh2"]
+[ext_resource type="Script" uid="uid://dklyu82vqu4au" path="res://customer service interface/start.gd" id="3_5n27b"]
+[ext_resource type="Script" uid="uid://tfyqfy65k6p1" path="res://Level_select/level_check_3.gd" id="4_hy2h5"]
+[ext_resource type="Script" uid="uid://ckp1gu5t7sy6u" path="res://Level_select/level_check_2.gd" id="4_xmg2i"]
+
+[sub_resource type="SystemFont" id="SystemFont_4w3uj"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_xmjh2"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+font_stretch = 50
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hy2h5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xmg2i"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_5n27b"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+font_stretch = 50
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xmjh2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hy2h5"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="Level_select" type="Control" unique_id=875641599]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -6.0
+offset_right = 3.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1008735552]
+layout_mode = 0
+offset_left = -150.0
+offset_top = -263.0
+offset_right = -110.0
+offset_bottom = -223.0
+scale = Vector2(56.916122, 255.92462)
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1281136419]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 60.0
+offset_right = 2274.0
+offset_bottom = 285.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 110
+text = "Level Select"
+
+[node name="Label5" type="Label" parent="." unique_id=1817256285]
+layout_mode = 0
+offset_left = 858.0
+offset_top = 426.0
+offset_right = 2904.0
+offset_bottom = 651.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 130
+text = "[MORE COMING!!]"
+
+[node name="Button" type="Button" parent="." unique_id=998356953]
+layout_mode = 0
+offset_left = 1.5258789e-05
+offset_top = 12.000061
+offset_right = 160.27003
+offset_bottom = 173.00006
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_xmjh2")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_hy2h5")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xmg2i")
+text = "⮜"
+script = ExtResource("3_5n27b")
+room_path = "uid://dm28vdet4x4it"
+
+[node name="Button2" type="Button" parent="." unique_id=329442400]
+layout_mode = 0
+offset_left = 97.0
+offset_top = 218.00002
+offset_right = 691.0
+offset_bottom = 339.0
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_5n27b")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_xmjh2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hy2h5")
+text = "[SHIFT 1[ ]"
+script = ExtResource("3_5n27b")
+room_path = "uid://bfq7gfonvs8j2"
+
+[node name="Button3" type="Button" parent="." unique_id=1681042610]
+layout_mode = 0
+offset_left = 909.99994
+offset_top = 218.00002
+offset_right = 1636.0
+offset_bottom = 339.0
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_5n27b")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_xmjh2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hy2h5")
+text = "[SHIFT 2[ ]"
+script = ExtResource("2_hy2h5")
+next_room = "uid://blunvsk01chby"
+
+[node name="Button4" type="Button" parent="." unique_id=1441178906]
+layout_mode = 0
+offset_left = 96.99995
+offset_top = 418.0
+offset_right = 823.00006
+offset_bottom = 539.0
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_5n27b")
+theme_override_font_sizes/font_size = 120
+theme_override_styles/normal = SubResource("StyleBoxEmpty_xmjh2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hy2h5")
+text = "[SHIFT 3[ ]"
+script = ExtResource("2_hy2h5")
+next_room = "uid://cuc6uabbj8pr7"
+
+[node name="Label2" type="Label" parent="." unique_id=468539310]
+visible = false
+layout_mode = 0
+offset_left = 673.0
+offset_top = 191.0
+offset_right = 791.0
+offset_bottom = 403.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 158
+text = "✓"
+script = ExtResource("2_xmjh2")
+
+[node name="Label4" type="Label" parent="." unique_id=2131517894]
+visible = false
+layout_mode = 0
+offset_left = 673.0
+offset_top = 391.0
+offset_right = 791.0
+offset_bottom = 603.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 158
+text = "✓"
+script = ExtResource("4_hy2h5")
+
+[node name="Label3" type="Label" parent="." unique_id=715272347]
+visible = false
+layout_mode = 0
+offset_left = 1468.0
+offset_top = 191.0
+offset_right = 1586.0
+offset_bottom = 403.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_4w3uj")
+theme_override_font_sizes/font_size = 158
+text = "✓"
+script = ExtResource("4_xmg2i")

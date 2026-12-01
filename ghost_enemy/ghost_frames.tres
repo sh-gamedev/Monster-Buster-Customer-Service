@@ -1,0 +1,162 @@
+[gd_resource type="SpriteFrames" load_steps=34 format=3]
+
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_00.png" id="idle_0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_01.png" id="idle_1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_02.png" id="idle_2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_03.png" id="idle_3"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_04.png" id="idle_4"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/idle_05.png" id="idle_5"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_00.png" id="fly_0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_01.png" id="fly_1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_02.png" id="fly_2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_03.png" id="fly_3"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_04.png" id="fly_4"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_05.png" id="fly_5"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_06.png" id="fly_6"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/fly_07.png" id="fly_7"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_00.png" id="shoot_0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_01.png" id="shoot_1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_02.png" id="shoot_2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_03.png" id="shoot_3"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_04.png" id="shoot_4"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_05.png" id="shoot_5"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_06.png" id="shoot_6"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/shoot_07.png" id="shoot_7"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/hurt_00.png" id="hurt_0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/hurt_01.png" id="hurt_1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/hurt_02.png" id="hurt_2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_00.png" id="death_0"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_01.png" id="death_1"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_02.png" id="death_2"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_03.png" id="death_3"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_04.png" id="death_4"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_05.png" id="death_5"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_06.png" id="death_6"]
+[ext_resource type="Texture2D" path="res://ghost_enemy/frames/death_07.png" id="death_7"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_5")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("fly_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("fly_7")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("shoot_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("shoot_7")
+}],
+"loop": false,
+"name": &"shoot",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("hurt_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hurt_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("hurt_2")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("death_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("death_7")
+}],
+"loop": false,
+"name": &"death",
+"speed": 10.0
+}]

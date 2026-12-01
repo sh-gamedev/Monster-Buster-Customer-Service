@@ -1,0 +1,410 @@
+[gd_scene format=3 uid="uid://bj5qwbx6ivask"]
+
+[ext_resource type="Texture2D" uid="uid://dsy6buxn5yfoc" path="res://textures/rack_123.png" id="3_fykta"]
+[ext_resource type="Texture2D" uid="uid://dmj35kimvjpya" path="res://textures/window123.png" id="4_awx27"]
+[ext_resource type="Texture2D" uid="uid://dtdowfdof86e0" path="res://textures/bookshelf.png" id="5_xltu8"]
+[ext_resource type="Texture2D" uid="uid://drtwk2t7gbwk0" path="res://textures/door123.png" id="6_3ol3h"]
+[ext_resource type="PackedScene" uid="uid://bfsvw1chq0qnf" path="res://player2d/player_2d.tscn" id="7_y5f3g"]
+[ext_resource type="Texture2D" uid="uid://bkdvdprkbey1i" path="res://animations/death_frames/death_frame_1.png" id="9_1fofl"]
+[ext_resource type="Texture2D" uid="uid://dwtbkt0b5wtgr" path="res://animations/death_frames/death_frame_2.png" id="10_4d3a1"]
+[ext_resource type="Texture2D" uid="uid://kippcu1wcwd" path="res://animations/death_frames/death_frame_3.png" id="11_t7j0g"]
+[ext_resource type="Texture2D" uid="uid://bssdw6nqwdk85" path="res://animations/death_frames/death_frame_4.png" id="12_pgkjy"]
+[ext_resource type="Texture2D" uid="uid://o3fnsvnrto1n" path="res://animations/death_frames/death_frame_5.png" id="13_e70xw"]
+[ext_resource type="Texture2D" uid="uid://cvajfvlp3ulv4" path="res://animations/death_frames/death_frame_6.png" id="14_n2cx1"]
+[ext_resource type="Texture2D" uid="uid://cu8nj1h5k31kc" path="res://animations/death_frames/death_frame_7.png" id="15_3tyfb"]
+[ext_resource type="Texture2D" uid="uid://coq7uegldjqr1" path="res://animations/death_frames/death_frame_8.png" id="16_kh1op"]
+[ext_resource type="Texture2D" uid="uid://vha6gmb5w1vf" path="res://animations/death_frames/death_frame_9.png" id="17_jqky2"]
+[ext_resource type="Texture2D" uid="uid://dhk1d5otc12o5" path="res://animations/death_frames/death_frame_10.png" id="18_8arso"]
+[ext_resource type="Texture2D" uid="uid://c4ljpc5636hcy" path="res://textures/painting_123.png" id="18_qpg8g"]
+[ext_resource type="Texture2D" uid="uid://de52tso6e65r" path="res://animations/death_frames/death_frame_11.png" id="19_meq1n"]
+[ext_resource type="Texture2D" uid="uid://eerdqa8q6h08" path="res://textures/table_123.png" id="19_r13iy"]
+[ext_resource type="Texture2D" uid="uid://b2j42ci0evbow" path="res://textures/drug123.png" id="20_h607g"]
+[ext_resource type="Texture2D" uid="uid://vaom6gdesqcl" path="res://textures/drug1234.png" id="21_0o16w"]
+[ext_resource type="Texture2D" uid="uid://dgo3ut5trnd5" path="res://textures/drug1235.png" id="22_h607g"]
+[ext_resource type="PackedScene" uid="uid://xvchtn03fod3" path="res://ghost_enemy/ghost_enemy.tscn" id="23_0o16w"]
+[ext_resource type="Texture2D" uid="uid://dxtjkhfugeoqj" path="res://textures/shift_412.png" id="23_7j1m0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kh56w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0e54j"]
+size = Vector2(1938.5005, 67)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3lawi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kh56w"]
+
+[sub_resource type="SystemFont" id="SystemFont_0o16w"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iikqx"]
+size = Vector2(27.000038, 26.700012)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3lawi"]
+size = Vector2(20.615387, 19.76923)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iikqx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_1fofl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4d3a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t7j0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pgkjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e70xw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_n2cx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3tyfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kh1op")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jqky2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8arso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 16.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8yynt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_1fofl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4d3a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_t7j0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pgkjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e70xw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_n2cx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3tyfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kh1op")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jqky2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8arso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_meq1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7j1m0")
+}],
+"loop": 1,
+"name": &"complete",
+"speed": 16.0
+}]
+
+[node name="service_2" type="Node2D" unique_id=88567422]
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1794900449]
+modulate = Color(0.55180764, 0.19501525, 0, 1)
+self_modulate = Color(0.9717755, 0.97177535, 0.97177535, 1)
+position = Vector2(966.3207, 518.1172)
+rotation = 3.1415927
+scale = Vector2(3948.44, -1844.0691)
+mesh = SubResource("BoxMesh_kh56w")
+
+[node name="Rack123" type="Sprite2D" parent="." unique_id=1846338892]
+position = Vector2(1136, 886)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_fykta")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=878084236]
+position = Vector2(959.00006, 1054)
+scale = Vector2(0.9999996, 0.99999976)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=888760797]
+shape = SubResource("RectangleShape2D_0e54j")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D" unique_id=1012458256]
+modulate = Color(0.27615574, 0.1733832, 0.1110288, 1)
+position = Vector2(3.249878, -0.375)
+scale = Vector2(1940.001, 66.249954)
+mesh = SubResource("BoxMesh_3lawi")
+
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="StaticBody2D" unique_id=1831743002]
+modulate = Color(0.27615574, 0.1733832, 0.1110288, 1)
+position = Vector2(1085.1404, -301.49512)
+scale = Vector2(634.2801, 37.00994)
+mesh = SubResource("BoxMesh_3lawi")
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="StaticBody2D" unique_id=1639225293]
+modulate = Color(0.27615574, 0.1733832, 0.1110288, 1)
+position = Vector2(290.14, -496.49518)
+scale = Vector2(634.2801, 37.00994)
+mesh = SubResource("BoxMesh_3lawi")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=954486957]
+position = Vector2(979.0004, -515.0002)
+scale = Vector2(2.0858393, 54.855213)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1633643782]
+position = Vector2(-979.00055, -515.0002)
+scale = Vector2(2.0858393, 54.855213)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=577114902]
+position = Vector2(743.00024, -2027.0005)
+scale = Vector2(2.0858393, 97.73118)
+shape = SubResource("RectangleShape2D_kh56w")
+
+[node name="Label" type="Label" parent="." unique_id=1650149525]
+offset_left = 42.0
+offset_top = 53.0
+offset_right = 2088.0
+offset_bottom = 278.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_0o16w")
+theme_override_font_sizes/font_size = 60
+text = "find objects to
+jump ontp and gain height!!"
+
+[node name="Window123" type="Sprite2D" parent="." unique_id=1421338625]
+position = Vector2(1539, 314)
+scale = Vector2(1.7888937, 1.7888937)
+texture = ExtResource("4_awx27")
+
+[node name="Painting123" type="Sprite2D" parent="." unique_id=1495825157]
+position = Vector2(821, 754)
+texture = ExtResource("18_qpg8g")
+
+[node name="Table123" type="Sprite2D" parent="Painting123" unique_id=472249722]
+position = Vector2(614, 199)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("19_r13iy")
+
+[node name="Drug123" type="Sprite2D" parent="Painting123" unique_id=535185002]
+position = Vector2(278, 48)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("20_h607g")
+
+[node name="Drug124" type="Sprite2D" parent="Painting123" unique_id=167101789]
+position = Vector2(363, 48)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("20_h607g")
+
+[node name="Drug1234" type="Sprite2D" parent="Painting123" unique_id=1221556234]
+position = Vector2(537, 106)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("21_0o16w")
+
+[node name="Drug1235" type="Sprite2D" parent="Painting123" unique_id=344393114]
+position = Vector2(597, 106)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("21_0o16w")
+
+[node name="Drug1236" type="Sprite2D" parent="Painting123" unique_id=2097728029]
+position = Vector2(661, 106)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("21_0o16w")
+
+[node name="Drug1237" type="Sprite2D" parent="Painting123" unique_id=1857616177]
+position = Vector2(270, 145.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("22_h607g")
+
+[node name="Drug1238" type="Sprite2D" parent="Painting123" unique_id=174348393]
+position = Vector2(376, 145.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("22_h607g")
+
+[node name="Drug1239" type="Sprite2D" parent="Painting123" unique_id=991760804]
+position = Vector2(376, 230)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("22_h607g")
+
+[node name="Drug1240" type="Sprite2D" parent="Painting123" unique_id=22178979]
+position = Vector2(265, 230.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("22_h607g")
+
+[node name="Bookshelf" type="Sprite2D" parent="." unique_id=971334481]
+position = Vector2(233, 949)
+scale = Vector2(0.55173105, 0.55173105)
+texture = ExtResource("5_xltu8")
+
+[node name="Bookshelf2" type="Sprite2D" parent="Bookshelf" unique_id=1621362466]
+position = Vector2(-251.93445, 0.00012207031)
+texture = ExtResource("5_xltu8")
+
+[node name="Bookshelf5" type="Sprite2D" parent="Bookshelf" unique_id=211063654]
+position = Vector2(259.18427, 0.00012207031)
+texture = ExtResource("5_xltu8")
+
+[node name="Bookshelf3" type="Sprite2D" parent="Bookshelf" unique_id=1729753578]
+position = Vector2(0, -254.43274)
+texture = ExtResource("5_xltu8")
+
+[node name="Bookshelf4" type="Sprite2D" parent="Bookshelf" unique_id=565502962]
+position = Vector2(-251.93445, -254.43262)
+texture = ExtResource("5_xltu8")
+
+[node name="Bookshelf6" type="Sprite2D" parent="Bookshelf" unique_id=1840961212]
+position = Vector2(-251.93445, -508.17944)
+texture = ExtResource("5_xltu8")
+
+[node name="Door123" type="Sprite2D" parent="." unique_id=1590801414]
+position = Vector2(538, 842.00006)
+scale = Vector2(0.69392574, 0.6939257)
+texture = ExtResource("6_3ol3h")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=663046702]
+collision_mask = 4096
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1831373519]
+position = Vector2(2040.8901, 752.87994)
+scale = Vector2(0.32694826, 0.5869939)
+shape = SubResource("RectangleShape2D_0e54j")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D2" unique_id=596596629]
+position = Vector2(1245.8901, 557.87994)
+scale = Vector2(0.32694826, 0.5869939)
+shape = SubResource("RectangleShape2D_0e54j")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D2" unique_id=631694877]
+position = Vector2(164.9997, 877.5)
+scale = Vector2(10.000003, 9.999998)
+shape = SubResource("RectangleShape2D_iikqx")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1747586548]
+position = Vector2(95, 667.5)
+scale = Vector2(6.499997, 6.4999986)
+shape = SubResource("RectangleShape2D_3lawi")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D2" unique_id=916397650]
+position = Vector2(376.99994, 949.25)
+scale = Vector2(6.499997, 6.4999986)
+shape = SubResource("RectangleShape2D_3lawi")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1658802910]
+position = Vector2(1435, 949)
+scale = Vector2(11.299998, 5.5009365)
+shape = SubResource("RectangleShape2D_3lawi")
+
+[node name="player2d" parent="." unique_id=496814731 node_paths=PackedStringArray("death_animation") instance=ExtResource("7_y5f3g")]
+position = Vector2(552, 955)
+collision_mask = 4097
+bolt_speed = 2000.0
+death_animation = NodePath("../death")
+death_scene_path = "uid://bj5qwbx6ivask"
+
+[node name="GhostEnemy" parent="." unique_id=319885815 node_paths=PackedStringArray("completion_animation") instance=ExtResource("23_0o16w")]
+position = Vector2(1826, -485)
+knockback_resistance = 0.7
+invincible_time = 0.07
+hover_height = 100.0
+hover_bob_speed = 3.0
+follow_target_height = true
+projectile_speed = 470.0
+chase_shake_strength = 1.0
+next_room_path = "uid://corhdtn5w7q0o"
+completion_animation = NodePath("../complete")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=820692692]
+anchor_mode = 0
+
+[node name="death" type="AnimatedSprite2D" parent="." unique_id=875905744]
+position = Vector2(958, 543)
+scale = Vector2(1.1600013, 1.12)
+sprite_frames = SubResource("SpriteFrames_iikqx")
+animation = &"death"
+
+[node name="complete" type="AnimatedSprite2D" parent="." unique_id=1766819857]
+z_index = 6
+position = Vector2(958, 543)
+scale = Vector2(1.1600013, 1.12)
+sprite_frames = SubResource("SpriteFrames_8yynt")
+animation = &"complete"

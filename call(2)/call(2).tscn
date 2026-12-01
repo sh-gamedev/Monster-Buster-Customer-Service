@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://1kpwxf6vhjgm"]
+
+[ext_resource type="Texture2D" uid="uid://civlowahe6cni" path="res://textures/person_2.png" id="1_1idaa"]
+[ext_resource type="Script" uid="uid://besphyv0fdreu" path="res://call(2)/shift.gd" id="2_5g7of"]
+[ext_resource type="Texture2D" uid="uid://dvrgb60uc7wq6" path="res://textures/arrow.png" id="3_gog02"]
+[ext_resource type="Texture2D" uid="uid://bn6b2rojm5c44" path="res://textures/arrow_flipeed.png" id="4_rq332"]
+[ext_resource type="Script" uid="uid://6i8eljlkcses" path="res://call(2)/arrow.gd" id="5_v8r7c"]
+
+[sub_resource type="SystemFont" id="SystemFont_eryls"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_s1ibg"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+font_stretch = 50
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_oioce"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i85so"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_egyf3"]
+font_names = PackedStringArray("Consolas")
+font_weight = 900
+subpixel_positioning = 0
+
+[node name="call(1)" type="Control" unique_id=663415270]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=689881529]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2047190408]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 59.0
+offset_right = 1082.0
+offset_bottom = 1139.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_1idaa")
+
+[node name="details" type="Label" parent="." unique_id=28292488]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 640.0
+offset_right = 402.0
+offset_bottom = 925.0
+theme_override_fonts/font = SubResource("SystemFont_eryls")
+theme_override_font_sizes/font_size = 68
+text = "Jamal James
+50 5th Street
+Brooklyn, NY 10311
+United States of America
+"
+
+[node name="shift" type="Button" parent="." unique_id=88951329]
+visible = false
+layout_mode = 0
+offset_left = 655.0
+offset_top = 289.00003
+offset_right = 1813.0
+offset_bottom = 524.0
+scale = Vector2(1, 1.2799994)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = SubResource("SystemFont_s1ibg")
+theme_override_font_sizes/font_size = 234
+theme_override_styles/normal = SubResource("StyleBoxEmpty_oioce")
+theme_override_styles/hover = SubResource("StyleBoxFlat_i85so")
+text = "[ SHIFT ]"
+script = ExtResource("2_5g7of")
+room_path = "uid://dfglyra0c1klv"
+next_3d_scene_path = "uid://dfglyra0c1klv"
+movement_speed = 0.5
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1468688577 node_paths=PackedStringArray("label", "label2", "label3", "label4", "show_button")]
+layout_mode = 0
+offset_left = 1067.0
+offset_top = 400.0
+offset_right = 1574.0
+offset_bottom = 593.0
+texture_normal = ExtResource("3_gog02")
+texture_hover = ExtResource("4_rq332")
+script = ExtResource("5_v8r7c")
+label = NodePath("../Label")
+label2 = NodePath("../Label2")
+label3 = NodePath("../Label3")
+label4 = NodePath("../Label4")
+show_button = NodePath("../shift")
+
+[node name="Label" type="Label" parent="." unique_id=1006603843]
+layout_mode = 0
+offset_left = 533.0
+offset_top = 162.0
+offset_right = 2579.0
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_egyf3")
+theme_override_font_sizes/font_size = 110
+text = "HELP BRO!!"
+
+[node name="Label2" type="Label" parent="." unique_id=495807724]
+visible = false
+layout_mode = 0
+offset_left = 533.0
+offset_top = 162.0
+offset_right = 2579.0
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_egyf3")
+theme_override_font_sizes/font_size = 110
+text = "A WEIRD DRAGON IS 
+ATTACKING
+ME !!"
+
+[node name="Label3" type="Label" parent="." unique_id=222541584]
+visible = false
+layout_mode = 0
+offset_left = 533.0
+offset_top = 162.0
+offset_right = 2579.0
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_egyf3")
+theme_override_font_sizes/font_size = 110
+text = "ITS LIKE.. 8 FEET 
+TALL!"
+
+[node name="Label4" type="Label" parent="." unique_id=968936457]
+visible = false
+layout_mode = 0
+offset_left = 533.0
+offset_top = 162.0
+offset_right = 2579.0
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_egyf3")
+theme_override_font_sizes/font_size = 110
+text = "AHHHHHH, ITS 
+DESTROYING MY GYM!!"
